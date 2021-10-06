@@ -129,6 +129,7 @@ Kedua solusi memiliki sisi fun terhadap user karena user tidak harus mengulang g
 
 ## 4. Technical Design
 ### 4.1 Class Diagram
+![](https://cdn.discordapp.com/attachments/518459158261923841/895367639742943252/unknown.png)
 
 ### 4.2 Activity Diagram
 ![](https://cdn.discordapp.com/attachments/518459158261923841/895346722673393726/unknown.png)
